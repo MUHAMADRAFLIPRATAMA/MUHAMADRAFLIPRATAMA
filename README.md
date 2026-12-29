@@ -1,6 +1,6 @@
 <a href="https://github.com/MUHAMADRAFLIPRATAMA">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MUHAMADRAFLIPRATAMA/MUHAMADRAFLIPRATAMA/main/dark_mode.svg?v=202612281251">
-    <img alt="Muhamad Rafli Pratama's GitHub Profile README" src="https://raw.githubusercontent.com/MUHAMADRAFLIPRATAMA/MUHAMADRAFLIPRATAMA/main/light_mode.svg?v=202612281251">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MUHAMADRAFLIPRATAMA/MUHAMADRAFLIPRATAMA/main/dark_mode.svg?v=202612291202">
+    <img alt="Muhamad Rafli Pratama's GitHub Profile README" src="https://raw.githubusercontent.com/MUHAMADRAFLIPRATAMA/MUHAMADRAFLIPRATAMA/main/light_mode.svg?v=202612291202">
   </picture>
 </a>
